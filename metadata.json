@@ -1,0 +1,6 @@
+{
+  "name": "BARCODE",
+  "description": "Minimalist dark-mode songwriting workspace with integrated beat player, real waveform analysis, and an intelligent phonetic Czech rhyme engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-bg-base: #101014;
+  --color-bg-surface: #16161c;
+  --color-bg-elevated: #1d1d26;
+  --color-bg-hover: #24242f;
+  --color-border-subtle: #262632;
+  --color-accent: #9875ff;
+  --color-accent-hover: #a78aff;
+  --color-accent-blue: #5b8def;
+  --color-text-primary: #f4f4f6;
+  --color-text-muted: #9a9aa8;
+  --color-text-subtle: #6e6e7d;
+}
+
+:root {
+  color-scheme: dark;
+  background-color: #101014;
+  color: #f4f4f6;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: #101014;
+  font-family: "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Restrained dark studio scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* Custom audio range inputs */
+input[type="range"].studio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"].studio-range::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 2px;
+  background: #2a2a36;
+}
+input[type="range"].studio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: #f4f4f6;
+  margin-top: -4px;
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+input[type="range"].studio-range:hover::-webkit-slider-thumb {
+  background: #9875ff;
+  transform: scale(1.15);
+}
+input[type="range"].studio-range:focus-visible {
+  outline: none;
+}
+input[type="range"].studio-range:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid #9875ff;
+  outline-offset: 2px;
+}

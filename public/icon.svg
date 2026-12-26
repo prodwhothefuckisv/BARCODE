@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#101014"/>
+  <rect x="64" y="64" width="384" height="384" rx="64" fill="#171720" stroke="#262638" stroke-width="6"/>
+  <!-- Barcode / Audio wave lines -->
+  <g fill="#9875FF">
+    <rect x="110" y="150" width="16" height="212" rx="8" />
+    <rect x="142" y="190" width="28" height="132" rx="8" />
+    <rect x="186" y="130" width="14" height="252" rx="7" />
+    <rect x="216" y="170" width="22" height="172" rx="8" />
+    <rect x="254" y="110" width="32" height="292" rx="10" fill="#B39BFF"/>
+    <rect x="302" y="160" width="18" height="192" rx="8" />
+    <rect x="336" y="140" width="24" height="232" rx="8" />
+    <rect x="376" y="180" width="26" height="152" rx="8" />
+  </g>
+  <!-- Accent audio dots -->
+  <circle cx="270" cy="80" r="10" fill="#38BDF8"/>
+  <circle cx="270" cy="432" r="10" fill="#38BDF8"/>
+</svg>
